@@ -7423,6 +7423,6 @@ CONFIG_ARCH_USE_MEMTEST=y
 #
 # KernelSU
 #
-CONFIG_KSU=y
+# CONFIG_KSU is not set
 # CONFIG_KSU_DEBUG is not set
 # end of KernelSU
