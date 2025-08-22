@@ -1,4 +1,4 @@
 [submodule "KernelSU"]
 	path = KernelSU
-	url = https://github.com/tiann/KernelSU
+	url = https://github.com/Bliss-Bass/KernelSU
 	tag = v1.0.1
